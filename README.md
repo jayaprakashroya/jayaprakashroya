@@ -133,4 +133,4 @@ Full-stack app where patients book doctor appointments and users get role-approp
 
 ## Get in Touch
 
-[LinkedIn](https://www.linkedin.com/in/maneri-jaya-prakash9014/) · [Portfolio](https://jayaprakashroya.github.io/Myportofolio/) · [manerijayaprakash@gmail.com](mailto:manerijayaprakash@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maneri-jaya-prakash/) · [Portfolio](https://jayaprakashroya.github.io/Myportofolio/) · [manerijayaprakash@gmail.com](mailto:manerijayaprakash@gmail.com)
